@@ -1,13 +1,13 @@
 {
-  "name": "bs5-simple-starter",
+  "name": "bs5-simple-wordpress-theme",
   "version": "1.0.0",
-  "description": "Simple workflow for working with and customizing Bootstrap 5",
+  "description": "Responsive custom made Word Press Theme ",
   "main": "index.js",
   "scripts": {
     "sass:build": "sass --no-source-map scss:css",
     "sass:watch": "sass --no-source-map --watch scss:css"
   },
-  "author": "Brad Traversy",
+  "author": "Aleksandra Łęgowik-Gałgan",
   "license": "MIT",
   "devDependencies": {
     "@fortawesome/fontawesome-free": "^6.4.0",
